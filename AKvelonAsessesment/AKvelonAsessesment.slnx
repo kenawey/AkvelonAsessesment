@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../FizzBuzzDetectorTests/AkvelonAssessment.Tests.csproj" />
+  <Project Path="AkvelonAsessesment.csproj" />
+</Solution>
